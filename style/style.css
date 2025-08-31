@@ -1,0 +1,170 @@
+
+.open-sans-normal {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.primary-color{
+    color: #FD6E0A;
+}
+.dark-2{
+    color: #474747;
+}
+.dark-3{
+    color: #757575;
+}
+.bg-color{
+    background-color: #FFF8F3;
+}
+.btn-primary{
+    background-color: #FD6E0A;
+    padding: 18px 35px;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+}
+.section-title{
+    font-size: 35px;
+    font-weight: 700;
+}
+.section-description{
+    color: #757575;
+    font-size: 16px;
+    margin: 30px 0;
+}
+.text-center{
+    text-align: center;
+}
+.section-margin{
+     margin-top: 100px;
+}
+/* header section */
+.header{
+    background-image: url('../images/developer.png'), url('../images/header_bg.png');
+    background-repeat: no-repeat;
+    background-position: top 20% left, bottom right;
+}
+/* navsection */
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 150px;
+}
+.nav-title{
+    font-weight: 800;
+    font-size: 45px;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav ul li{
+    list-style: none;
+    margin-right: 50px;
+}
+nav ul li a{
+    text-decoration: none;
+}
+/* banner section */
+.banner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 150px;
+}
+.banner-description{
+    max-width: 585px;
+}
+.banner .grettings{
+    font-weight: 600;
+    font-size: 45px;
+}
+.banner-title{
+    font-weight: 700;
+    font-size: 75px;
+    margin: 30px 0;
+}
+.banner .des{
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.banner-image{
+    width: 585px;
+}
+/* main */
+main{
+    max-width: 1140px;
+    margin: 0 auto;
+}
+.about{
+    padding: 130px 150px;
+    text-align: center;
+   
+}
+.about-items{
+    display: flex;
+    justify-content: space-around;
+}
+.skill-container{
+    display: flex;
+    gap: 24px;
+}
+.skills .despadd{
+    padding: 0 100px;
+}
+.skill{
+    padding: 30px;
+    box-shadow: 0 6px 50px 0 rgba(0, 0, 0, 0.06);
+}
+.resume-container{
+    display: flex;
+    gap: 30px;
+}
+.resume-column-title{
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+.experience-title{
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+.experience-subtitle{
+    font-size: 20px;
+    font-weight: 600;
+}
+.experience-des{
+    font-size: 16px;
+}
+.resume-button{
+    text-align: center;
+    margin-top: 15px;
+}
+footer{
+    display: flex;
+    gap: 60px;
+}
+.footer-column{
+    padding: 100px 200px;
+    width: 50%;
+}
+.footer-icon a{
+    margin-right: 15px;
+}
+footer input[type="text"], input[type="email"], textarea{
+    margin-bottom: 20px;
+    width: 100%;
+    padding: 15px 15px;
+    border: none;
+    border-radius: 5px;
+    color: #474747;
+}
